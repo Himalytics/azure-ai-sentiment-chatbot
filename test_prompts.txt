@@ -1,0 +1,10 @@
+Use these prompts for screenshots and testing:
+
+1. help
+2. about
+3. examples
+4. sentiment: I loved the chatbot demo because it was simple and useful.
+5. sentiment: I am frustrated because the Azure endpoint was hard to configure.
+6. keyphrases: Azure AI Language can analyze sentiment and extract key phrases from text.
+7. x
+8. [blank message]
